@@ -1,0 +1,6 @@
+{
+  "name": "SmartStudy AI",
+  "description": "Nền tảng học tập thông minh tích hợp Video YouTube, tài liệu PDF và Trợ lý AI giúp học sinh học tập trung, hiệu quả.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
